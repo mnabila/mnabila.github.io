@@ -4,7 +4,7 @@ date = '2026-07-04'
 title = 'Menerapkan DDD dan Clean Architecture di Backend Service'
 type = 'blog'
 description = 'Pengalaman menerapkan Domain-Driven Design dan Clean Architecture di backend service, dari organisasi kode sampai strategi modularitas yang siap dimigrasi ke microservice'
-image = ''
+image = []
 tags = ['architecture', 'ddd', 'clean-architecture', 'golang', 'software-design']
 +++
 

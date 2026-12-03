@@ -4,7 +4,7 @@ date = '2026-04-23'
 title = 'Konfigurasi MySQL Replication Master-Slave di Ubuntu Server'
 type = 'blog'
 description = 'Konfigurasi MySQL replication master-slave di Ubuntu Server 22.04 untuk memisahkan beban read dan write pada backend dengan traffic tinggi'
-image = ''
+image = []
 tags = ['mysql', 'replication', 'database', 'ubuntu', 'server']
 +++
 

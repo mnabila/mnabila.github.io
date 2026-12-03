@@ -5,7 +5,7 @@ lastmod = '2026-03-15'
 title = 'Berkenalan dengan tmux'
 type = 'blog'
 description = 'Pengenalan dan konfigurasi dasar tmux untuk membuka banyak sesi terminal dalam satu window.'
-image = ''
+image = []
 tags = ['tmux']
 +++
 

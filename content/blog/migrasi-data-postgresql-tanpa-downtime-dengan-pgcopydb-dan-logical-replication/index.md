@@ -4,7 +4,7 @@ date = '2026-06-27'
 title = 'Migrasi Data PostgreSQL Tanpa Downtime dengan pgcopydb dan Logical Replication'
 type = 'blog'
 description = 'Memindahkan seluruh database PostgreSQL dari server lama ke server baru tanpa menghentikan layanan menggunakan pgcopydb untuk initial copy dan logical replication untuk sinkronisasi perubahan hingga cutover'
-image = ''
+image = []
 tags = ['postgresql', 'pgcopydb', 'logical-replication', 'migration', 'docker', 'ubuntu']
 +++
 

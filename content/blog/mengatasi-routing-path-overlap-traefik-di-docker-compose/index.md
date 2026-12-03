@@ -4,7 +4,7 @@ date = '2026-08-30'
 title = 'Mengatasi Routing Path Overlap Traefik di Docker Compose'
 type = 'blog'
 description = 'Kenapa request ke /dashboard/api malah nyasar ke frontend, bukan backend, saat dua service berbagi path prefix di Traefik, dan cara benerin lewat router priority di label Docker Compose'
-image = ''
+image = []
 tags = ['traefik', 'docker', 'docker-compose', 'routing', 'reverse-proxy', 'nginx']
 +++
 

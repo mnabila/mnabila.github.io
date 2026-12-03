@@ -4,7 +4,7 @@ date = '2026-08-14'
 title = 'Memahami systemd Journald untuk Logging dan Debugging Service di Linux'
 type = 'blog'
 description = 'Mengulik systemd journald sebagai pusat logging: cara kerja jurnal, membaca log dengan journalctl, filter berdasarkan unit, waktu, boot, dan prioritas, sampai bikin log persisten dan mengatur retensinya'
-image = ''
+image = []
 tags = ['systemd', 'journald', 'logging', 'linux']
 +++
 

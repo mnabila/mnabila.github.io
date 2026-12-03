@@ -4,7 +4,7 @@ date = '2026-08-15'
 title = 'Override systemd Service Tanpa Mengedit Unit Aslinya'
 type = 'blog'
 description = 'Cara mengubah perilaku systemd service pakai drop-in override lewat systemctl edit, tanpa menyentuh unit file bawaan yang bakal ketimpa setiap update paket'
-image = ''
+image = []
 tags = ['systemd', 'linux']
 +++
 

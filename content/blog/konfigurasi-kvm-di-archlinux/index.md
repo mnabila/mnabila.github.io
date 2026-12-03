@@ -4,7 +4,7 @@ date = '2026-04-06'
 title = 'Konfigurasi KVM di Archlinux'
 type = 'blog'
 description = 'Panduan lengkap instalasi dan konfigurasi KVM/QEMU di Archlinux menggunakan libvirt dan virt-manager untuk virtualisasi dengan performa mendekati bare metal.'
-image = ''
+image = []
 tags = ['kvm', 'qemu', 'libvirt', 'virtualisasi', 'archlinux']
 +++
 

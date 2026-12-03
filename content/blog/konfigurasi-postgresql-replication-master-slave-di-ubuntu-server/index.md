@@ -4,7 +4,7 @@ date = '2026-06-22'
 title = 'Konfigurasi PostgreSQL Replication Master-Slave di Ubuntu Server'
 type = 'blog'
 description = 'Konfigurasi PostgreSQL 16 replication master-slave menggunakan Docker Compose di 2 VM Ubuntu Server 22.04 untuk meningkatkan availability dan mendistribusikan beban read query'
-image = ''
+image = []
 tags = ['postgresql', 'replication', 'docker', 'docker-compose', 'ubuntu', 'server']
 +++
 

@@ -4,7 +4,7 @@ date = '2026-05-14'
 title = 'Konfigurasi Redis Replication Master-Slave di Ubuntu Server'
 type = 'blog'
 description = 'Konfigurasi Redis replication master-slave di Ubuntu Server 22.04 untuk high availability dan menangani trafik tinggi pada aplikasi production'
-image = ''
+image = []
 tags = ['redis', 'replication', 'ubuntu', 'server']
 +++
 

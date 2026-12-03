@@ -4,8 +4,11 @@ date = '2026-03-14T21:39:35+07:00'
 title = 'slog4me'
 type = 'project'
 description = 'A small Go library that adds template-based formatting and level-based routing to log/slog under 100 lines, built with generics.'
-image = ''
+image = ['thumbnail.png']
 repository = 'https://github.com/mnabila/slog4me'
+demo = ''
+category = 'library'
+status = 'shipped'
 languages = ['go']
 tools = ['slog', 'text-template']
 +++

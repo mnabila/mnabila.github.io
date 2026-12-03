@@ -4,7 +4,7 @@ date = '2026-04-11'
 title = 'Instalasi Kubernetes dengan k0s di Debian Server'
 type = 'blog'
 description = 'Panduan instalasi Kubernetes cluster di Debian server menggunakan k0s dengan setup 1 controller dan 1 worker node tanpa ribet konfigurasi'
-image = ''
+image = []
 tags = ['kubernetes', 'k0s', 'debian', 'container']
 +++
 

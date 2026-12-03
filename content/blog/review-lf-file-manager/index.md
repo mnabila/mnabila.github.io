@@ -5,7 +5,7 @@ lastmod = '2026-03-15'
 title = 'Review Lf File Manager'
 type = 'blog'
 description = 'Perbandingan lf dan ranger serta konfigurasi lf file manager sebagai pengganti ranger.'
-image = ''
+image = []
 tags = ['tui', 'file manager', 'lf', 'ranger']
 +++
 

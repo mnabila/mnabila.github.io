@@ -4,7 +4,7 @@ date = '2026-06-27'
 title = 'Konfigurasi Canary Deployment dengan Nginx di Ubuntu Server'
 type = 'blog'
 description = 'Menggunakan canary deployment di Nginx untuk memvalidasi infrastruktur baru dengan mengalirkan sebagian kecil trafik sebelum cutover penuh ke setup High Availability'
-image = ''
+image = []
 tags = ['nginx', 'canary-deployment', 'high-availability', 'ubuntu']
 +++
 

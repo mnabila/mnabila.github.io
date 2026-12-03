@@ -4,7 +4,7 @@ date = '2026-06-03'
 title = 'Konfigurasi Auto Inisialisasi Schema PostgreSQL di Docker'
 type = 'blog'
 description = 'Setup database PostgreSQL otomatis saat container pertama kali jalan menggunakan docker-entrypoint-initdb.d supaya tidak perlu migrasi manual tiap bikin environment baru'
-image = ''
+image = []
 tags = ['postgresql', 'docker', 'docker-compose']
 +++
 

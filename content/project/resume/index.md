@@ -4,8 +4,11 @@ date = '2026-03-15T09:58:37+07:00'
 title = 'Resume'
 type = 'project'
 description = 'The Hugo theme powering this site: warm-toned, resume-as-structured-data, taxonomy-driven tech stacks, and Tailwind CSS v4 with no build tooling beyond npm.'
-image = ''
+image = ['thumbnail.png']
 repository = 'https://github.com/mnabila/resume'
+demo = ''
+category = 'web'
+status = 'archived'
 languages = ['html', 'css', 'javascript']
 tools = ['hugo', 'tailwindcss']
 +++

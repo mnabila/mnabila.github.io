@@ -4,8 +4,11 @@ date = '2026-03-14T21:22:30+07:00'
 title = 'Devstack'
 type = 'project'
 description = 'One Docker Compose file for all my local dev infrastructure: PostgreSQL, MariaDB, RabbitMQ, Redis, Portainer, and n8n with persistent storage.'
-image = ''
+image = ['thumbnail.png']
 repository = 'https://github.com/mnabila/devstack'
+demo = ''
+category = 'devtools'
+status = 'shipped'
 languages = ['dockerfile']
 tools = ['docker', 'docker-compose', 'podman', 'postgresql', 'mariadb', 'rabbitmq', 'redis', 'portainer', 'n8n']
 +++

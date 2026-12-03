@@ -4,7 +4,7 @@ date = '2026-04-27'
 title = 'Mengatasi LSP Neovim yang Tidak Mau Mati Setelah Buffer Ditutup'
 type = 'blog'
 description = 'Cara menghentikan proses LSP secara otomatis di Neovim ketika tidak ada buffer aktif yang masih terhubung ke client.'
-image = ''
+image = []
 tags = ['neovim', 'lsp', 'archlinux', 'lua']
 +++
 

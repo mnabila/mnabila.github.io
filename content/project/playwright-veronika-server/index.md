@@ -4,8 +4,11 @@ date = '2026-03-14T15:44:43+07:00'
 title = 'Playwright Veronika Server'
 type = 'project'
 description = 'A headless browser automation server for testing Telkomsel Veronika chatbot: send a message via REST API, get the response back with a screenshot.'
-image = ''
+image = ['thumbnail.png']
 repository = 'https://github.com/mnabila/playwright_veronika_server'
+demo = ''
+category = 'automation'
+status = 'shipped'
 languages = ['typescript']
 tools = ['playwright', 'hono', 'docker', 'nodejs']
 +++

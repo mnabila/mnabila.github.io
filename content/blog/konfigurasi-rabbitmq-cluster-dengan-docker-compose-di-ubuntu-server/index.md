@@ -4,7 +4,7 @@ date = '2026-06-20'
 title = 'Konfigurasi RabbitMQ Cluster dengan Docker Compose di Ubuntu Server'
 type = 'blog'
 description = 'Konfigurasi RabbitMQ 4.2 cluster 3 node dengan quorum queue menggunakan Docker Compose di 3 VM Ubuntu Server 22.04 untuk high availability pada message broker microservices'
-image = ''
+image = []
 tags = ['rabbitmq', 'docker', 'docker-compose', 'high-availability', 'ubuntu']
 +++
 

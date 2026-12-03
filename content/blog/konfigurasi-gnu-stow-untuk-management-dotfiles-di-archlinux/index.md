@@ -5,7 +5,7 @@ lastmod = '2026-03-15'
 title = 'Konfigurasi GNU Stow untuk Management Dotfiles di Archlinux'
 type = 'blog'
 description = 'Cara menggunakan GNU Stow sebagai symlink manager untuk mengelola dotfiles di Archlinux.'
-image = ''
+image = []
 tags = ['stow']
 +++
 

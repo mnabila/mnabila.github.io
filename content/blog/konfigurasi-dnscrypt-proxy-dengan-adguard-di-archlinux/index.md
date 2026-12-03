@@ -4,7 +4,7 @@ date = '2026-04-05'
 title = 'Konfigurasi Dnscrypt Proxy dengan Adguard di Archlinux'
 type = 'blog'
 description = 'Cara mengkonfigurasi dnscrypt-proxy di Archlinux menggunakan AdGuard DNS untuk enkripsi DNS sekaligus ad blocking.'
-image = ''
+image = []
 tags = ['dnscrypt', 'dns', 'adguard', 'archlinux']
 +++
 

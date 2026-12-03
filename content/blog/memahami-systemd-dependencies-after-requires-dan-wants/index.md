@@ -4,7 +4,7 @@ date = '2026-08-15'
 title = 'Memahami systemd Dependencies: After vs Requires vs Wants'
 type = 'blog'
 description = 'Membedah perbedaan opsi dependency dan ordering di systemd, mulai dari kenapa After bukan Requires, kenapa Requires nggak menjamin urutan, sampai kombinasi mana yang benar buat bikin service saling bergantung tanpa race condition'
-image = ''
+image = []
 tags = ['systemd', 'linux']
 +++
 

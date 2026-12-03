@@ -4,7 +4,7 @@ date = '2026-08-08'
 title = 'Sinkronisasi Docker Volume antar Server dengan tar dan rsync di Ubuntu Server 22.04'
 type = 'blog'
 description = 'Cara memindahkan dan menyinkronkan named volume Docker antar dua server yang sama-sama berbasis container tanpa merusak permission dan ownership data'
-image = ''
+image = []
 tags = ['docker', 'volume', 'rsync', 'ubuntu']
 +++
 

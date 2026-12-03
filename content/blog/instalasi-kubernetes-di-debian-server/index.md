@@ -4,7 +4,7 @@ date = '2026-04-08'
 title = 'Instalasi Kubernetes di Debian Server dengan 1 Control Plane dan 1 Worker Node'
 type = 'blog'
 description = 'Panduan instalasi Kubernetes cluster di Debian server menggunakan kubeadm dengan setup minimal 1 control plane dan 1 worker node'
-image = ''
+image = []
 tags = ['kubernetes', 'debian']
 +++
 

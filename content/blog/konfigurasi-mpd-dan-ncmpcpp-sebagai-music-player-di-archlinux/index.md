@@ -4,7 +4,7 @@ date = '2026-04-05'
 title = 'Konfigurasi Mpd dan Ncmpcpp sebagai Music Player di Archlinux'
 type = 'blog'
 description = 'Cara mengkonfigurasi MPD dan ncmpcpp sebagai music player berbasis terminal di Archlinux untuk memutar koleksi musik FLAC dengan PipeWire audio output.'
-image = ''
+image = []
 tags = ['mpd', 'ncmpcpp', 'terminal', 'archlinux']
 +++
 

@@ -4,8 +4,11 @@ date = '2026-09-27T13:46:27+07:00'
 title = 'pesan'
 type = 'project'
 description = 'A keyboard-driven terminal email client in Rust that caches everything locally so it opens instantly, syncs in the background over IMAP IDLE, and authenticates with OAuth2 without ever storing your password.'
-image = ''
+image = ['thumbnail.png']
 repository = 'https://github.com/mnabila/pesan'
+demo = ''
+category = 'cli'
+status = 'shipped'
 languages = ['rust']
 tools = ['ratatui', 'tokio', 'sqlite', 'imap', 'oauth2']
 +++

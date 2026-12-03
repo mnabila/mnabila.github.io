@@ -5,7 +5,7 @@ lastmod = '2026-03-15'
 title = 'Aria2c Sebagai Download Engine di Qutebrowser'
 type = 'blog'
 description = 'Menggunakan aria2c sebagai download engine di qutebrowser melalui userscript dan monkeyscript.'
-image = ''
+image = []
 tags = ['browser', 'download', 'cli', 'userscript', 'monkeyscript']
 +++
 

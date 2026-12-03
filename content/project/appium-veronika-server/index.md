@@ -4,8 +4,11 @@ date = '2026-03-14T16:18:18+07:00'
 title = 'Appium Veronika Server'
 type = 'project'
 description = 'The mobile counterpart to Playwright Veronika Server: same REST API, but driving the actual MyTelkomsel Android app on real devices via Appium.'
-image = ''
+image = ['thumbnail.png']
 repository = 'https://github.com/mnabila/appium_veronika_server'
+demo = ''
+category = 'automation'
+status = 'shipped'
 languages = ['typescript']
 tools = ['appium', 'hono', 'webdriverio', 'docker', 'nodejs']
 +++

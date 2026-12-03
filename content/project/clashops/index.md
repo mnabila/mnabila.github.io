@@ -4,8 +4,11 @@ date = '2026-05-27T10:00:00+07:00'
 title = 'ClashOps'
 type = 'project'
 description = 'A Rust-based CLI toolkit for automating mobile game interactions through ADB, screen capture, and OpenCV template matching: lightweight, fast, and emulator-compatible.'
-image = ''
+image = ['thumbnail.png']
 repository = 'https://github.com/mnabila/clashops'
+demo = ''
+category = 'cli'
+status = 'shipped'
 languages = ['rust']
 tools = ['adb', 'opencv']
 +++

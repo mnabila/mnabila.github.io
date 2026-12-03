@@ -4,7 +4,7 @@ date = '2026-07-10'
 title = 'Konfigurasi Screen Mirroring Android tanpa scrcpy Client di Arch Linux'
 type = 'blog'
 description = 'Cara mengonsumsi stream scrcpy server langsung dengan ffmpeg dan mpv untuk screen mirroring yang lebih ringan tanpa scrcpy client'
-image = ''
+image = []
 tags = ['scrcpy', 'ffmpeg', 'mpv', 'android', 'archlinux']
 +++
 

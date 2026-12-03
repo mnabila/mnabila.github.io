@@ -4,8 +4,11 @@ date = '2026-03-14T21:50:16+07:00'
 title = 'DroidApps'
 type = 'project'
 description = 'A Bash script that runs Android apps in their own windows on Linux: pick an app from rofi, it launches on a secondary display and mirrors via scrcpy.'
-image = ''
+image = ['thumbnail.png']
 repository = 'https://github.com/mnabila/droidapps'
+demo = ''
+category = 'cli'
+status = 'shipped'
 languages = ['bash']
 tools = ['scrcpy', 'adb', 'rofi', 'bash']
 +++

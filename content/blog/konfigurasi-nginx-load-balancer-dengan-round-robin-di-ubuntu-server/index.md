@@ -4,7 +4,7 @@ date = '2026-06-27'
 title = 'Konfigurasi Nginx Load Balancer dengan Round Robin di Ubuntu Server'
 type = 'blog'
 description = 'Konfigurasi Nginx sebagai load balancer dengan metode round robin untuk mendistribusikan trafik ke beberapa backend dan menjaga ketersediaan layanan di Ubuntu Server 22.04'
-image = ''
+image = []
 tags = ['nginx', 'load-balancer', 'ubuntu', 'high-availability']
 +++
 

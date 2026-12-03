@@ -4,7 +4,7 @@ date = '2026-04-05'
 title = 'Konfigurasi Pipewire Menggantikan Pulseaudio di Archlinux'
 type = 'blog'
 description = 'Cara migrasi dari PulseAudio ke PipeWire di Archlinux untuk memutar koleksi musik FLAC dengan kualitas lossless dan konfigurasi audio yang optimal.'
-image = ''
+image = []
 tags = ['pipewire', 'audio', 'flac', 'lossless', 'archlinux']
 +++
 

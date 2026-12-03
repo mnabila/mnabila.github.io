@@ -4,7 +4,7 @@ date = '2026-08-08'
 title = 'Menjadwalkan Task dengan Systemd Timer sebagai Pengganti Cron di Linux'
 type = 'blog'
 description = 'Cara mengganti cron dengan systemd timer untuk penjadwalan task yang lebih andal, dengan log terpusat, dependency management, dan fitur catch-up yang tidak dimiliki cron'
-image = ''
+image = []
 tags = ['systemd', 'linux', 'cron', 'automation', 'scheduling']
 +++
 

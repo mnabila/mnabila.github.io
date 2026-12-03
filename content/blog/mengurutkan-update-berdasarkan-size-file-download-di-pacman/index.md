@@ -5,7 +5,7 @@ lastmod = '2026-03-15'
 title = 'Mengurutkan Update Berdasarkan Size File Download di Pacman'
 type = 'blog'
 description = 'Metode sorting update package berdasarkan ukuran file download di pacman untuk koneksi internet lambat.'
-image = ''
+image = []
 tags = ['pacman', 'update', 'bash']
 +++
 

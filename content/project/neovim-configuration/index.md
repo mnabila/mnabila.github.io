@@ -4,8 +4,11 @@ date = '2026-03-14T09:21:13+07:00'
 title = 'Neovim Configuration'
 type = 'project'
 description = 'My Neovim setup, rewritten from scratch in Lua: modular, lazy-loaded, and structured like a real codebase instead of a giant init.vim.'
-image = ''
+image = ['thumbnail.png']
 repository = 'https://github.com/mnabila/nvimrc'
+demo = ''
+category = 'config'
+status = 'shipped'
 languages = ['lua']
 tools = ['neovim']
 +++

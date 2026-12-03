@@ -4,8 +4,11 @@ date = '{{ .Date }}'
 title = '{{ replace .File.ContentBaseName "-" " " | title }}'
 type = 'project'
 description = ''
-image = ''
+image = []
 repository = ''
+demo = ''
+category = ''
+status = ''
 languages = []
 tools = []
 +++

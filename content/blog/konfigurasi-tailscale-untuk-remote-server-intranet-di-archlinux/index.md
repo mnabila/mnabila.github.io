@@ -4,7 +4,7 @@ date = '2026-04-05'
 title = 'Konfigurasi Tailscale untuk Remote Server Intranet di Archlinux'
 type = 'blog'
 description = 'Cara menggunakan Tailscale di Archlinux untuk mengakses server yang berada di jaringan intranet dari mana saja tanpa perlu VPN tradisional atau port forwarding.'
-image = ''
+image = []
 tags = ['tailscale', 'vpn', 'wireguard', 'networking', 'archlinux']
 +++
 

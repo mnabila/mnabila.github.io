@@ -4,7 +4,7 @@ date = '2026-08-15'
 title = 'Konfigurasi Traefik sebagai API Gateway dengan Telemetry OpenTelemetry di Ubuntu Server'
 type = 'blog'
 description = 'Menjalankan Traefik sebagai container gateway yang auto-routing lewat label Docker, sekaligus mengalirkan metrics dan tracing ke Grafana Alloy di Ubuntu Server 22.04'
-image = ''
+image = []
 tags = ['traefik', 'opentelemetry', 'grafana-alloy', 'docker', 'observability', 'ubuntu', 'api-gateway']
 +++
 

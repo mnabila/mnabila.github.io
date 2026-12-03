@@ -4,7 +4,7 @@ date = '2026-08-08'
 title = 'Konfigurasi Backup Otomatis dengan Restic dan Rclone di Ubuntu Server'
 type = 'blog'
 description = 'Cara mengarsipkan log aplikasi ke storage terpisah sebelum dihapus logrotator, terenkripsi dan terjadwal otomatis dengan restic dan rclone, lengkap dengan retention policy dan verifikasi restore'
-image = ''
+image = []
 tags = ['restic', 'rclone', 'ubuntu']
 +++
 

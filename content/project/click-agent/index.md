@@ -4,8 +4,11 @@ date = '2026-10-04T10:00:00+07:00'
 title = 'click-agent'
 type = 'project'
 description = 'A Rust CLI that automates any Android screen from YAML workflows, combining OpenCV template matching with vision-model element finding and native scrcpy capture.'
-image = ''
+image = ['thumbnail.png']
 repository = 'https://github.com/mnabila/click-agent'
+demo = ''
+category = 'cli'
+status = 'WIP'
 languages = ['rust']
 tools = ['opencv', 'adb', 'scrcpy', 'tesseract', 'openh264', 'yaml']
 +++

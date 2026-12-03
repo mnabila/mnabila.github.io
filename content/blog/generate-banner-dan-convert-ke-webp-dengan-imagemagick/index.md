@@ -4,7 +4,7 @@ date = '2026-04-08'
 title = 'Generate Banner dan Convert Image ke WebP dengan ImageMagick'
 type = 'blog'
 description = 'Cara menggunakan ImageMagick untuk resize, optimize, dan convert gambar ke format WebP langsung dari terminal tanpa perlu aplikasi GUI.'
-image = ''
+image = []
 tags = ['imagemagick', 'webp', 'cli']
 +++
 

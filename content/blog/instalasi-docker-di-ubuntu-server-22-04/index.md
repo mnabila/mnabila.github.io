@@ -4,7 +4,7 @@ date = '2026-04-08'
 title = 'Instalasi Docker di Ubuntu Server 22.04 dan Solusi Error OCI Runtime'
 type = 'blog'
 description = 'Pengalaman instalasi Docker di Ubuntu 22.04 yang terkendala error OCI runtime saat menjalankan container dengan Docker Compose'
-image = ''
+image = []
 tags = ['docker', 'ubuntu', 'docker-compose', 'troubleshooting', 'container']
 +++
 

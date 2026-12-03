@@ -5,7 +5,7 @@ lastmod = '2026-04-06'
 title = 'Konfigurasi Tuned untuk Optimasi Performa di Archlinux'
 type = 'blog'
 description = 'Cara menggunakan tuned untuk optimasi performa sistem secara otomatis di Archlinux berdasarkan profil workload yang sedang berjalan.'
-image = ''
+image = []
 tags = ['tuned', 'performance', 'power-management', 'archlinux']
 +++
 

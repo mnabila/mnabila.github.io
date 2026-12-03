@@ -4,7 +4,7 @@ date = '2026-04-05'
 title = 'Konfigurasi Driver Nvidia Rtx 3050 di Archlinux dengan Systemd Boot'
 type = 'blog'
 description = 'Cara install dan konfigurasi driver NVIDIA RTX 3050 di Archlinux yang menggunakan systemd-boot sebagai bootloader.'
-image = ''
+image = []
 tags = ['nvidia', 'driver', 'systemd-boot', 'archlinux']
 +++
 

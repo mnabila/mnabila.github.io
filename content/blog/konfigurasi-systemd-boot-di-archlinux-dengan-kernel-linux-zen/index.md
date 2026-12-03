@@ -4,7 +4,7 @@ date = '2026-04-07'
 title = 'Konfigurasi Systemd Boot di Archlinux dengan Kernel Linux Zen'
 type = 'blog'
 description = 'Panduan setup systemd-boot sebagai bootloader di Archlinux menggunakan kernel linux-zen, mulai dari instalasi hingga konfigurasi boot entry.'
-image = ''
+image = []
 tags = ['systemd-boot', 'bootloader', 'linux-zen', 'archlinux', 'uefi']
 +++
 

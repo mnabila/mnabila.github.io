@@ -4,7 +4,7 @@ date = '2026-06-27'
 title = 'Komparasi Base Image Nginx dan Caddy untuk Dockerisasi Frontend'
 type = 'blog'
 description = 'Membandingkan Nginx dan Caddy sebagai base image Docker untuk menyajikan static frontend hasil build, dari ukuran image hingga kemudahan konfigurasi'
-image = ''
+image = []
 tags = ['nginx', 'caddy', 'docker', 'frontend', 'vite']
 +++
 

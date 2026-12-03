@@ -4,7 +4,7 @@ date = '2026-08-08'
 title = 'Menjalankan Aplikasi sebagai Systemd Service di Linux'
 type = 'blog'
 description = 'Cara menjalankan aplikasi custom sebagai systemd service supaya jalan otomatis saat boot, restart sendiri ketika crash, dan lognya tercatat rapi'
-image = ''
+image = []
 tags = ['systemd', 'linux', 'daemon', 'deployment', 'service']
 +++
 

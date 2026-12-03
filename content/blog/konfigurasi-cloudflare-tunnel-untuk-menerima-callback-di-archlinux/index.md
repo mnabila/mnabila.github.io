@@ -4,7 +4,7 @@ date = '2026-04-05'
 title = 'Konfigurasi Cloudflare Tunnel untuk Menerima Callback di Archlinux'
 type = 'blog'
 description = 'Cara menggunakan Cloudflare Tunnel di Archlinux untuk mengekspos local server agar bisa menerima callback dari service eksternal saat development.'
-image = ''
+image = []
 tags = ['cloudflare', 'tunnel', 'networking', 'archlinux']
 +++
 

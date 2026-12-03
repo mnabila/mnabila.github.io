@@ -4,7 +4,7 @@ date = '2026-04-11'
 title = 'Menjalankan Kubernetes Pod di Podman dengan Kube Play'
 type = 'blog'
 description = 'Cara menjalankan Kubernetes YAML manifest langsung di Podman menggunakan perintah podman kube play tanpa perlu cluster Kubernetes'
-image = ''
+image = []
 tags = ['podman', 'kubernetes', 'container']
 +++
 

@@ -4,7 +4,7 @@ date = '2026-05-30'
 title = 'Konfigurasi v4l2loopback dan scrcpy untuk Virtual Webcam Android di Archlinux'
 type = 'blog'
 description = 'Cara mengubah layar Android menjadi device /dev/video di Linux menggunakan v4l2loopback dan scrcpy, berguna untuk computer vision, OBS, atau streaming tanpa capture card fisik.'
-image = ''
+image = []
 tags = ['v4l2loopback', 'scrcpy', 'android', 'webcam', 'archlinux']
 +++
 

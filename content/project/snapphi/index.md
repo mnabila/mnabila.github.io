@@ -4,8 +4,11 @@ date = '2026-06-09T10:00:00+07:00'
 title = 'Snapphi'
 type = 'project'
 description = 'A payment orchestration platform for the Indonesian market, putting Xendit, Midtrans, and Doku behind a single API with strategy-based routing, automated settlement, and a multi-tenant admin dashboard.'
-image = ''
+image = []
 repository = ''
+demo = ''
+category = 'saas'
+status = 'shipped'
 languages = ['rust', 'typescript']
 tools = ['axum', 'react', 'postgresql', 'rabbitmq', 'redis', 'docker']
 +++

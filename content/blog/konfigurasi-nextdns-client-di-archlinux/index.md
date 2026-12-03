@@ -5,7 +5,7 @@ lastmod = '2026-03-15'
 title = 'Konfigurasi Nextdns Client di Archlinux'
 type = 'blog'
 description = 'Cara mengimplementasikan NextDNS sebagai DNS firewall untuk keamanan berselancar di internet pada Archlinux.'
-image = ''
+image = []
 tags = ['nextdns', 'dns', 'blockads']
 +++
 

@@ -4,7 +4,7 @@ date = '2026-04-18'
 title = 'Hardening Ubuntu Server untuk Mencegah Serangan'
 type = 'blog'
 description = 'Panduan hardening Ubuntu Server untuk mencegah serangan umum seperti brute force SSH, crypto miner, dan malware'
-image = ''
+image = []
 tags = ['security', 'ubuntu', 'server', 'hardening', 'linux']
 +++
 
